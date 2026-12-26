@@ -1,0 +1,219 @@
+{
+  "version": "v46",
+  "model": "F10_ABDDiseaseGraph",
+  "strict": "F10_Strict",
+  "frozen_v45_model_sha256": "209f5f20bd289dccf9373fe568d7734b7fedd8310b7155752fea6061dc09e5ba",
+  "input_shape": [
+    90,
+    140
+  ],
+  "seed": 42,
+  "static_compact_aux": 0.6,
+  "dynamic_aux": 0.3,
+  "logistic_C": 0.0003,
+  "shrinkage": 0.15,
+  "lag_frames": 1,
+  "rank": 8,
+  "encoder_H": 0.6,
+  "readout_H": 0.5,
+  "site_pairs": 256,
+  "full_sites": [
+    "S1",
+    "S2",
+    "S3",
+    "S6",
+    "S7",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25"
+  ],
+  "dev_sites": [
+    "S1",
+    "S2",
+    "S7",
+    "S9",
+    "S10",
+    "S14",
+    "S15",
+    "S20"
+  ],
+  "groups": {
+    "FULL": [
+      "F10_ABDDiseaseGraph",
+      "F00_GenericMatched",
+      "F02_RawAnti",
+      "F06_ABConcat",
+      "F11_ABDJoint",
+      "A04_FixedDevChoice",
+      "DenseFC_Ridge",
+      "LogEuclidean"
+    ],
+    "STRICT": [
+      "F10_Strict",
+      "F00_Strict",
+      "F02_Strict",
+      "F06_Strict"
+    ],
+    "F10": [
+      "F10_ABDDiseaseGraph",
+      "F00_GenericMatched",
+      "F02_RawAnti",
+      "F06_ABConcat",
+      "F09_ABDGeneric",
+      "F10_RandomGraph",
+      "F10_LabelPermGraph",
+      "F10_DuplicateOmega",
+      "F10_Reverse_1",
+      "F10_Reverse_2",
+      "F10_Reverse_3",
+      "F10_Absolute",
+      "F10_RawGraph",
+      "F10_PartialWhiten",
+      "F10_GraphDiagonal"
+    ]
+  },
+  "pairs": {
+    "FULL": [
+      [
+        "F10_ABDDiseaseGraph",
+        "F00_GenericMatched"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F02_RawAnti"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F06_ABConcat"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F11_ABDJoint"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "A04_FixedDevChoice"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "DenseFC_Ridge"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "LogEuclidean"
+      ],
+      [
+        "F02_RawAnti",
+        "F00_GenericMatched"
+      ]
+    ],
+    "STRICT": [
+      [
+        "F10_Strict",
+        "F00_Strict"
+      ],
+      [
+        "F10_Strict",
+        "F02_Strict"
+      ],
+      [
+        "F10_Strict",
+        "F06_Strict"
+      ],
+      [
+        "F02_Strict",
+        "F00_Strict"
+      ]
+    ],
+    "F10": [
+      [
+        "F10_ABDDiseaseGraph",
+        "F00_GenericMatched"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F02_RawAnti"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F06_ABConcat"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F09_ABDGeneric"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F10_RandomGraph"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F10_LabelPermGraph"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F10_DuplicateOmega"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F10_Reverse_1"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F10_Reverse_2"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F10_Reverse_3"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F10_Absolute"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F10_RawGraph"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F10_PartialWhiten"
+      ],
+      [
+        "F10_ABDDiseaseGraph",
+        "F10_GraphDiagonal"
+      ]
+    ]
+  },
+  "inner_sites": 2,
+  "bootstrap": 1000,
+  "max_hours": 5,
+  "zip_max_bytes": 200000000,
+  "fixture": false,
+  "confirmed_real_v46": false,
+  "primary": [
+    [
+      "FULL",
+      "F10_ABDDiseaseGraph",
+      "F00_GenericMatched"
+    ],
+    [
+      "STRICT",
+      "F10_Strict",
+      "F00_Strict"
+    ]
+  ]
+}
